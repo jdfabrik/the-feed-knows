@@ -1,0 +1,1241 @@
+{
+ "label": "SAMPLE DATA",
+ "note": "Persona: likes food and animals, prefers tutorials, swipes past most sports.",
+ "events": [
+  {
+   "t": 1796155200000,
+   "type": "session_start",
+   "n": 40
+  },
+  {
+   "t": 1796155200000,
+   "type": "nav",
+   "from": null,
+   "to": "r01",
+   "method": "scroll",
+   "gap_ms": 0
+  },
+  {
+   "t": 1796155200000,
+   "type": "exposure_start",
+   "reel": "r01"
+  },
+  {
+   "t": 1796155200900,
+   "type": "embed_ready",
+   "reel": "r01"
+  },
+  {
+   "t": 1796155201818.8503,
+   "type": "not_interested",
+   "reel": "r01"
+  },
+  {
+   "t": 1796155201867.211,
+   "type": "exposure_end",
+   "reel": "r01",
+   "dwell_ms": 967,
+   "raw_ms": 1867,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155201867.211,
+   "type": "nav",
+   "from": "r01",
+   "to": "r02",
+   "method": "scroll",
+   "gap_ms": 1867.2109375
+  },
+  {
+   "t": 1796155201867.211,
+   "type": "exposure_start",
+   "reel": "r02"
+  },
+  {
+   "t": 1796155202767.211,
+   "type": "embed_ready",
+   "reel": "r02"
+  },
+  {
+   "t": 1796155203567.211,
+   "type": "play_intent",
+   "reel": "r02"
+  },
+  {
+   "t": 1796155259917.211,
+   "type": "save",
+   "reel": "r02"
+  },
+  {
+   "t": 1796155266267.211,
+   "type": "exposure_end",
+   "reel": "r02",
+   "dwell_ms": 63500,
+   "raw_ms": 64400,
+   "play": true,
+   "dwell_after_play_ms": 62000,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155266267.211,
+   "type": "nav",
+   "from": "r02",
+   "to": "r03",
+   "method": "scroll",
+   "gap_ms": 64400
+  },
+  {
+   "t": 1796155266267.211,
+   "type": "exposure_start",
+   "reel": "r03"
+  },
+  {
+   "t": 1796155267167.211,
+   "type": "embed_ready",
+   "reel": "r03"
+  },
+  {
+   "t": 1796155271789.007,
+   "type": "exposure_end",
+   "reel": "r03",
+   "dwell_ms": 4622,
+   "raw_ms": 5522,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155271789.007,
+   "type": "nav",
+   "from": "r03",
+   "to": "r04",
+   "method": "scroll",
+   "gap_ms": 5521.796142578125
+  },
+  {
+   "t": 1796155271789.007,
+   "type": "exposure_start",
+   "reel": "r04"
+  },
+  {
+   "t": 1796155272689.007,
+   "type": "embed_ready",
+   "reel": "r04"
+  },
+  {
+   "t": 1796155273489.007,
+   "type": "play_intent",
+   "reel": "r04"
+  },
+  {
+   "t": 1796155285565.071,
+   "type": "like",
+   "reel": "r04"
+  },
+  {
+   "t": 1796155288784.0872,
+   "type": "exposure_end",
+   "reel": "r04",
+   "dwell_ms": 16095,
+   "raw_ms": 16995,
+   "play": true,
+   "dwell_after_play_ms": 14595,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155288784.0872,
+   "type": "nav",
+   "from": "r04",
+   "to": "r05",
+   "method": "scroll",
+   "gap_ms": 16995.080078125
+  },
+  {
+   "t": 1796155288784.0872,
+   "type": "exposure_start",
+   "reel": "r05"
+  },
+  {
+   "t": 1796155289684.0872,
+   "type": "embed_ready",
+   "reel": "r05"
+  },
+  {
+   "t": 1796155293992.2017,
+   "type": "exposure_end",
+   "reel": "r05",
+   "dwell_ms": 4308,
+   "raw_ms": 5208,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155293992.2017,
+   "type": "nav",
+   "from": "r05",
+   "to": "r06",
+   "method": "scroll",
+   "gap_ms": 5208.114501953125
+  },
+  {
+   "t": 1796155293992.2017,
+   "type": "exposure_start",
+   "reel": "r06"
+  },
+  {
+   "t": 1796155294892.2017,
+   "type": "embed_ready",
+   "reel": "r06"
+  },
+  {
+   "t": 1796155295692.2017,
+   "type": "play_intent",
+   "reel": "r06"
+  },
+  {
+   "t": 1796155303334.914,
+   "type": "exposure_end",
+   "reel": "r06",
+   "dwell_ms": 8443,
+   "raw_ms": 9343,
+   "play": true,
+   "dwell_after_play_ms": 6943,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155303334.914,
+   "type": "nav",
+   "from": "r06",
+   "to": "r07",
+   "method": "scroll",
+   "gap_ms": 9342.71240234375
+  },
+  {
+   "t": 1796155303334.914,
+   "type": "exposure_start",
+   "reel": "r07"
+  },
+  {
+   "t": 1796155304234.914,
+   "type": "embed_ready",
+   "reel": "r07"
+  },
+  {
+   "t": 1796155308028.2092,
+   "type": "exposure_end",
+   "reel": "r07",
+   "dwell_ms": 3793,
+   "raw_ms": 4693,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155308028.2092,
+   "type": "nav",
+   "from": "r07",
+   "to": "r08",
+   "method": "scroll",
+   "gap_ms": 4693.295166015625
+  },
+  {
+   "t": 1796155308028.2092,
+   "type": "exposure_start",
+   "reel": "r08"
+  },
+  {
+   "t": 1796155308928.2092,
+   "type": "embed_ready",
+   "reel": "r08"
+  },
+  {
+   "t": 1796155310093.371,
+   "type": "exposure_end",
+   "reel": "r08",
+   "dwell_ms": 1165,
+   "raw_ms": 2065,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155310093.371,
+   "type": "nav",
+   "from": "r08",
+   "to": "r09",
+   "method": "scroll",
+   "gap_ms": 2065.161865234375
+  },
+  {
+   "t": 1796155310093.371,
+   "type": "exposure_start",
+   "reel": "r09"
+  },
+  {
+   "t": 1796155310993.371,
+   "type": "embed_ready",
+   "reel": "r09"
+  },
+  {
+   "t": 1796155312184.4888,
+   "type": "exposure_end",
+   "reel": "r09",
+   "dwell_ms": 1191,
+   "raw_ms": 2091,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155312184.4888,
+   "type": "nav",
+   "from": "r09",
+   "to": "r10",
+   "method": "scroll",
+   "gap_ms": 2091.11767578125
+  },
+  {
+   "t": 1796155312184.4888,
+   "type": "exposure_start",
+   "reel": "r10"
+  },
+  {
+   "t": 1796155313084.4888,
+   "type": "embed_ready",
+   "reel": "r10"
+  },
+  {
+   "t": 1796155313739.3218,
+   "type": "exposure_end",
+   "reel": "r10",
+   "dwell_ms": 655,
+   "raw_ms": 1555,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155313739.3218,
+   "type": "nav",
+   "from": "r10",
+   "to": "r11",
+   "method": "scroll",
+   "gap_ms": 1554.8330078125
+  },
+  {
+   "t": 1796155313739.3218,
+   "type": "exposure_start",
+   "reel": "r11"
+  },
+  {
+   "t": 1796155314639.3218,
+   "type": "embed_ready",
+   "reel": "r11"
+  },
+  {
+   "t": 1796155315439.3218,
+   "type": "play_intent",
+   "reel": "r11"
+  },
+  {
+   "t": 1796155347839.3218,
+   "type": "like",
+   "reel": "r11"
+  },
+  {
+   "t": 1796155356139.3218,
+   "type": "exposure_end",
+   "reel": "r11",
+   "dwell_ms": 41500,
+   "raw_ms": 42400,
+   "play": true,
+   "dwell_after_play_ms": 40000,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155356139.3218,
+   "type": "nav",
+   "from": "r11",
+   "to": "r12",
+   "method": "scroll",
+   "gap_ms": 42400
+  },
+  {
+   "t": 1796155356139.3218,
+   "type": "exposure_start",
+   "reel": "r12"
+  },
+  {
+   "t": 1796155357039.3218,
+   "type": "embed_ready",
+   "reel": "r12"
+  },
+  {
+   "t": 1796155360473.2212,
+   "type": "exposure_end",
+   "reel": "r12",
+   "dwell_ms": 3434,
+   "raw_ms": 4334,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155360473.2212,
+   "type": "nav",
+   "from": "r12",
+   "to": "r13",
+   "method": "scroll",
+   "gap_ms": 4333.8994140625
+  },
+  {
+   "t": 1796155360473.2212,
+   "type": "exposure_start",
+   "reel": "r13"
+  },
+  {
+   "t": 1796155361373.2212,
+   "type": "embed_ready",
+   "reel": "r13"
+  },
+  {
+   "t": 1796155362173.2212,
+   "type": "play_intent",
+   "reel": "r13"
+  },
+  {
+   "t": 1796155374927.3887,
+   "type": "exposure_end",
+   "reel": "r13",
+   "dwell_ms": 13554,
+   "raw_ms": 14454,
+   "play": true,
+   "dwell_after_play_ms": 12054,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155374927.3887,
+   "type": "nav",
+   "from": "r13",
+   "to": "r14",
+   "method": "scroll",
+   "gap_ms": 14454.16748046875
+  },
+  {
+   "t": 1796155374927.3887,
+   "type": "exposure_start",
+   "reel": "r14"
+  },
+  {
+   "t": 1796155375827.3887,
+   "type": "embed_ready",
+   "reel": "r14"
+  },
+  {
+   "t": 1796155381989.1453,
+   "type": "exposure_end",
+   "reel": "r14",
+   "dwell_ms": 6162,
+   "raw_ms": 7062,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155381989.1453,
+   "type": "nav",
+   "from": "r14",
+   "to": "r15",
+   "method": "scroll",
+   "gap_ms": 7061.756591796875
+  },
+  {
+   "t": 1796155381989.1453,
+   "type": "exposure_start",
+   "reel": "r15"
+  },
+  {
+   "t": 1796155382889.1453,
+   "type": "embed_ready",
+   "reel": "r15"
+  },
+  {
+   "t": 1796155383689.1453,
+   "type": "play_intent",
+   "reel": "r15"
+  },
+  {
+   "t": 1796155401557.1006,
+   "type": "exposure_end",
+   "reel": "r15",
+   "dwell_ms": 18668,
+   "raw_ms": 19568,
+   "play": true,
+   "dwell_after_play_ms": 17168,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155401557.1006,
+   "type": "nav",
+   "from": "r15",
+   "to": "r16",
+   "method": "scroll",
+   "gap_ms": 19567.955322265625
+  },
+  {
+   "t": 1796155401557.1006,
+   "type": "exposure_start",
+   "reel": "r16"
+  },
+  {
+   "t": 1796155402457.1006,
+   "type": "embed_ready",
+   "reel": "r16"
+  },
+  {
+   "t": 1796155407451.3813,
+   "type": "exposure_end",
+   "reel": "r16",
+   "dwell_ms": 4994,
+   "raw_ms": 5894,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155407451.3813,
+   "type": "nav",
+   "from": "r16",
+   "to": "r17",
+   "method": "scroll",
+   "gap_ms": 5894.28076171875
+  },
+  {
+   "t": 1796155407451.3813,
+   "type": "exposure_start",
+   "reel": "r17"
+  },
+  {
+   "t": 1796155408351.3813,
+   "type": "embed_ready",
+   "reel": "r17"
+  },
+  {
+   "t": 1796155409214.3245,
+   "type": "exposure_end",
+   "reel": "r17",
+   "dwell_ms": 863,
+   "raw_ms": 1763,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155409214.3245,
+   "type": "nav",
+   "from": "r17",
+   "to": "r18",
+   "method": "scroll",
+   "gap_ms": 1762.943115234375
+  },
+  {
+   "t": 1796155409214.3245,
+   "type": "exposure_start",
+   "reel": "r18"
+  },
+  {
+   "t": 1796155410114.3245,
+   "type": "embed_ready",
+   "reel": "r18"
+  },
+  {
+   "t": 1796155410960.5403,
+   "type": "exposure_end",
+   "reel": "r18",
+   "dwell_ms": 846,
+   "raw_ms": 1746,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155410960.5403,
+   "type": "nav",
+   "from": "r18",
+   "to": "r19",
+   "method": "scroll",
+   "gap_ms": 1746.2158203125
+  },
+  {
+   "t": 1796155410960.5403,
+   "type": "exposure_start",
+   "reel": "r19"
+  },
+  {
+   "t": 1796155411860.5403,
+   "type": "embed_ready",
+   "reel": "r19"
+  },
+  {
+   "t": 1796155412715.1863,
+   "type": "exposure_end",
+   "reel": "r19",
+   "dwell_ms": 855,
+   "raw_ms": 1755,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155412715.1863,
+   "type": "nav",
+   "from": "r19",
+   "to": "r20",
+   "method": "scroll",
+   "gap_ms": 1754.64599609375
+  },
+  {
+   "t": 1796155412715.1863,
+   "type": "exposure_start",
+   "reel": "r20"
+  },
+  {
+   "t": 1796155413615.1863,
+   "type": "embed_ready",
+   "reel": "r20"
+  },
+  {
+   "t": 1796155414415.1863,
+   "type": "play_intent",
+   "reel": "r20"
+  },
+  {
+   "t": 1796155462494.2532,
+   "type": "like",
+   "reel": "r20"
+  },
+  {
+   "t": 1796155474714.02,
+   "type": "exposure_end",
+   "reel": "r20",
+   "dwell_ms": 61099,
+   "raw_ms": 61999,
+   "play": true,
+   "dwell_after_play_ms": 59599,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155474714.02,
+   "type": "nav",
+   "from": "r20",
+   "to": "r21",
+   "method": "scroll",
+   "gap_ms": 61998.833740234375
+  },
+  {
+   "t": 1796155474714.02,
+   "type": "exposure_start",
+   "reel": "r21"
+  },
+  {
+   "t": 1796155475614.02,
+   "type": "embed_ready",
+   "reel": "r21"
+  },
+  {
+   "t": 1796155478372.9565,
+   "type": "exposure_end",
+   "reel": "r21",
+   "dwell_ms": 2759,
+   "raw_ms": 3659,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155478372.9565,
+   "type": "nav",
+   "from": "r21",
+   "to": "r22",
+   "method": "scroll",
+   "gap_ms": 3658.9365234375
+  },
+  {
+   "t": 1796155478372.9565,
+   "type": "exposure_start",
+   "reel": "r22"
+  },
+  {
+   "t": 1796155479272.9565,
+   "type": "embed_ready",
+   "reel": "r22"
+  },
+  {
+   "t": 1796155480072.9565,
+   "type": "play_intent",
+   "reel": "r22"
+  },
+  {
+   "t": 1796155493752.013,
+   "type": "save",
+   "reel": "r22"
+  },
+  {
+   "t": 1796155495360.797,
+   "type": "exposure_end",
+   "reel": "r22",
+   "dwell_ms": 16088,
+   "raw_ms": 16988,
+   "play": true,
+   "dwell_after_play_ms": 14588,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155495360.797,
+   "type": "nav",
+   "from": "r22",
+   "to": "r23",
+   "method": "scroll",
+   "gap_ms": 16987.840576171875
+  },
+  {
+   "t": 1796155495360.797,
+   "type": "exposure_start",
+   "reel": "r23"
+  },
+  {
+   "t": 1796155496260.797,
+   "type": "embed_ready",
+   "reel": "r23"
+  },
+  {
+   "t": 1796155499507.7583,
+   "type": "exposure_end",
+   "reel": "r23",
+   "dwell_ms": 3247,
+   "raw_ms": 4147,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155499507.7583,
+   "type": "nav",
+   "from": "r23",
+   "to": "r24",
+   "method": "scroll",
+   "gap_ms": 4146.961181640625
+  },
+  {
+   "t": 1796155499507.7583,
+   "type": "exposure_start",
+   "reel": "r24"
+  },
+  {
+   "t": 1796155500407.7583,
+   "type": "embed_ready",
+   "reel": "r24"
+  },
+  {
+   "t": 1796155501207.7583,
+   "type": "play_intent",
+   "reel": "r24"
+  },
+  {
+   "t": 1796155545573.1643,
+   "type": "exposure_end",
+   "reel": "r24",
+   "dwell_ms": 45165,
+   "raw_ms": 46065,
+   "play": true,
+   "dwell_after_play_ms": 43665,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155545573.1643,
+   "type": "nav",
+   "from": "r24",
+   "to": "r25",
+   "method": "scroll",
+   "gap_ms": 46065.406005859375
+  },
+  {
+   "t": 1796155545573.1643,
+   "type": "exposure_start",
+   "reel": "r25"
+  },
+  {
+   "t": 1796155546473.1643,
+   "type": "embed_ready",
+   "reel": "r25"
+  },
+  {
+   "t": 1796155551710.214,
+   "type": "exposure_end",
+   "reel": "r25",
+   "dwell_ms": 5237,
+   "raw_ms": 6137,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155551710.214,
+   "type": "nav",
+   "from": "r25",
+   "to": "r26",
+   "method": "scroll",
+   "gap_ms": 6137.0498046875
+  },
+  {
+   "t": 1796155551710.214,
+   "type": "exposure_start",
+   "reel": "r26"
+  },
+  {
+   "t": 1796155552610.214,
+   "type": "embed_ready",
+   "reel": "r26"
+  },
+  {
+   "t": 1796155553517.4922,
+   "type": "exposure_end",
+   "reel": "r26",
+   "dwell_ms": 907,
+   "raw_ms": 1807,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155553517.4922,
+   "type": "nav",
+   "from": "r26",
+   "to": "r27",
+   "method": "scroll",
+   "gap_ms": 1807.278076171875
+  },
+  {
+   "t": 1796155553517.4922,
+   "type": "exposure_start",
+   "reel": "r27"
+  },
+  {
+   "t": 1796155554417.4922,
+   "type": "embed_ready",
+   "reel": "r27"
+  },
+  {
+   "t": 1796155555142.1406,
+   "type": "exposure_end",
+   "reel": "r27",
+   "dwell_ms": 725,
+   "raw_ms": 1625,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155555142.1406,
+   "type": "nav",
+   "from": "r27",
+   "to": "r28",
+   "method": "scroll",
+   "gap_ms": 1624.6484375
+  },
+  {
+   "t": 1796155555142.1406,
+   "type": "exposure_start",
+   "reel": "r28"
+  },
+  {
+   "t": 1796155556042.1406,
+   "type": "embed_ready",
+   "reel": "r28"
+  },
+  {
+   "t": 1796155557206.4097,
+   "type": "exposure_end",
+   "reel": "r28",
+   "dwell_ms": 1164,
+   "raw_ms": 2064,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155557206.4097,
+   "type": "nav",
+   "from": "r28",
+   "to": "r29",
+   "method": "scroll",
+   "gap_ms": 2064.26904296875
+  },
+  {
+   "t": 1796155557206.4097,
+   "type": "exposure_start",
+   "reel": "r29"
+  },
+  {
+   "t": 1796155558106.4097,
+   "type": "embed_ready",
+   "reel": "r29"
+  },
+  {
+   "t": 1796155558906.4097,
+   "type": "play_intent",
+   "reel": "r29"
+  },
+  {
+   "t": 1796155574741.8162,
+   "type": "exposure_end",
+   "reel": "r29",
+   "dwell_ms": 16635,
+   "raw_ms": 17535,
+   "play": true,
+   "dwell_after_play_ms": 15135,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155574741.8162,
+   "type": "nav",
+   "from": "r29",
+   "to": "r30",
+   "method": "scroll",
+   "gap_ms": 17535.406494140625
+  },
+  {
+   "t": 1796155574741.8162,
+   "type": "exposure_start",
+   "reel": "r30"
+  },
+  {
+   "t": 1796155575641.8162,
+   "type": "embed_ready",
+   "reel": "r30"
+  },
+  {
+   "t": 1796155579663.1465,
+   "type": "exposure_end",
+   "reel": "r30",
+   "dwell_ms": 4021,
+   "raw_ms": 4921,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155579663.1465,
+   "type": "nav",
+   "from": "r30",
+   "to": "r31",
+   "method": "scroll",
+   "gap_ms": 4921.330322265625
+  },
+  {
+   "t": 1796155579663.1465,
+   "type": "exposure_start",
+   "reel": "r31"
+  },
+  {
+   "t": 1796155580563.1465,
+   "type": "embed_ready",
+   "reel": "r31"
+  },
+  {
+   "t": 1796155581363.1465,
+   "type": "play_intent",
+   "reel": "r31"
+  },
+  {
+   "t": 1796155605499.8376,
+   "type": "exposure_end",
+   "reel": "r31",
+   "dwell_ms": 24937,
+   "raw_ms": 25837,
+   "play": true,
+   "dwell_after_play_ms": 23437,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155605499.8376,
+   "type": "nav",
+   "from": "r31",
+   "to": "r32",
+   "method": "scroll",
+   "gap_ms": 25836.691162109375
+  },
+  {
+   "t": 1796155605499.8376,
+   "type": "exposure_start",
+   "reel": "r32"
+  },
+  {
+   "t": 1796155606399.8376,
+   "type": "embed_ready",
+   "reel": "r32"
+  },
+  {
+   "t": 1796155607072.307,
+   "type": "exposure_end",
+   "reel": "r32",
+   "dwell_ms": 672,
+   "raw_ms": 1572,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155607072.307,
+   "type": "nav",
+   "from": "r32",
+   "to": "r33",
+   "method": "scroll",
+   "gap_ms": 1572.46923828125
+  },
+  {
+   "t": 1796155607072.307,
+   "type": "exposure_start",
+   "reel": "r33"
+  },
+  {
+   "t": 1796155607972.307,
+   "type": "embed_ready",
+   "reel": "r33"
+  },
+  {
+   "t": 1796155608772.307,
+   "type": "play_intent",
+   "reel": "r33"
+  },
+  {
+   "t": 1796155619687.3147,
+   "type": "exposure_end",
+   "reel": "r33",
+   "dwell_ms": 11715,
+   "raw_ms": 12615,
+   "play": true,
+   "dwell_after_play_ms": 10215,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155619687.3147,
+   "type": "nav",
+   "from": "r33",
+   "to": "r34",
+   "method": "scroll",
+   "gap_ms": 12615.0078125
+  },
+  {
+   "t": 1796155619687.3147,
+   "type": "exposure_start",
+   "reel": "r34"
+  },
+  {
+   "t": 1796155620587.3147,
+   "type": "embed_ready",
+   "reel": "r34"
+  },
+  {
+   "t": 1796155624148.6978,
+   "type": "exposure_end",
+   "reel": "r34",
+   "dwell_ms": 3561,
+   "raw_ms": 4461,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155624148.6978,
+   "type": "nav",
+   "from": "r34",
+   "to": "r35",
+   "method": "scroll",
+   "gap_ms": 4461.383056640625
+  },
+  {
+   "t": 1796155624148.6978,
+   "type": "exposure_start",
+   "reel": "r35"
+  },
+  {
+   "t": 1796155625048.6978,
+   "type": "embed_ready",
+   "reel": "r35"
+  },
+  {
+   "t": 1796155626289.2837,
+   "type": "exposure_end",
+   "reel": "r35",
+   "dwell_ms": 1241,
+   "raw_ms": 2141,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155626289.2837,
+   "type": "nav",
+   "from": "r35",
+   "to": "r36",
+   "method": "scroll",
+   "gap_ms": 2140.5859375
+  },
+  {
+   "t": 1796155626289.2837,
+   "type": "exposure_start",
+   "reel": "r36"
+  },
+  {
+   "t": 1796155627189.2837,
+   "type": "embed_ready",
+   "reel": "r36"
+  },
+  {
+   "t": 1796155628097.86,
+   "type": "exposure_end",
+   "reel": "r36",
+   "dwell_ms": 909,
+   "raw_ms": 1809,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155628097.86,
+   "type": "nav",
+   "from": "r36",
+   "to": "r37",
+   "method": "scroll",
+   "gap_ms": 1808.576416015625
+  },
+  {
+   "t": 1796155628097.86,
+   "type": "exposure_start",
+   "reel": "r37"
+  },
+  {
+   "t": 1796155628997.86,
+   "type": "embed_ready",
+   "reel": "r37"
+  },
+  {
+   "t": 1796155629878.6172,
+   "type": "not_interested",
+   "reel": "r37"
+  },
+  {
+   "t": 1796155629924.973,
+   "type": "exposure_end",
+   "reel": "r37",
+   "dwell_ms": 927,
+   "raw_ms": 1827,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155629924.973,
+   "type": "nav",
+   "from": "r37",
+   "to": "r38",
+   "method": "scroll",
+   "gap_ms": 1827.11279296875
+  },
+  {
+   "t": 1796155629924.973,
+   "type": "exposure_start",
+   "reel": "r38"
+  },
+  {
+   "t": 1796155630824.973,
+   "type": "embed_ready",
+   "reel": "r38"
+  },
+  {
+   "t": 1796155631624.973,
+   "type": "play_intent",
+   "reel": "r38"
+  },
+  {
+   "t": 1796155641383.4712,
+   "type": "like",
+   "reel": "r38"
+  },
+  {
+   "t": 1796155644023.0957,
+   "type": "exposure_end",
+   "reel": "r38",
+   "dwell_ms": 13198,
+   "raw_ms": 14098,
+   "play": true,
+   "dwell_after_play_ms": 11698,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155644023.0957,
+   "type": "nav",
+   "from": "r38",
+   "to": "r39",
+   "method": "scroll",
+   "gap_ms": 14098.122802734375
+  },
+  {
+   "t": 1796155644023.0957,
+   "type": "exposure_start",
+   "reel": "r39"
+  },
+  {
+   "t": 1796155644923.0957,
+   "type": "embed_ready",
+   "reel": "r39"
+  },
+  {
+   "t": 1796155649653.0776,
+   "type": "exposure_end",
+   "reel": "r39",
+   "dwell_ms": 4730,
+   "raw_ms": 5630,
+   "play": false,
+   "dwell_after_play_ms": 0,
+   "embed": "ready"
+  },
+  {
+   "t": 1796155649653.0776,
+   "type": "nav",
+   "from": "r39",
+   "to": "r40",
+   "method": "scroll",
+   "gap_ms": 5629.98193359375
+  },
+  {
+   "t": 1796155649653.0776,
+   "type": "exposure_start",
+   "reel": "r40"
+  },
+  {
+   "t": 1796155650553.0776,
+   "type": "embed_ready",
+   "reel": "r40"
+  },
+  {
+   "t": 1796155651353.0776,
+   "type": "play_intent",
+   "reel": "r40"
+  },
+  {
+   "t": 1796155661287.0657,
+   "type": "exposure_end",
+   "reel": "r40",
+   "dwell_ms": 10734,
+   "raw_ms": 11634,
+   "play": true,
+   "dwell_after_play_ms": 9234,
+   "embed": "ready"
+  }
+ ]
+}

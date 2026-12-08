@@ -1,0 +1,32 @@
+{
+  "checked": "2026-12-08",
+  "note": "Signal names paraphrased from Meta's own pages. Meta publishes signal types and predictions, not weights.",
+  "sources": [
+    {"id": "s1", "title": "Instagram Ranking Explained (Adam Mosseri)", "url": "https://about.instagram.com/blog/announcements/instagram-ranking-explained", "date": "2023-05-31"},
+    {"id": "s2", "title": "Instagram Reels Chaining AI system card", "url": "https://transparency.meta.com/features/explaining-ranking/ig-reels-chaining/", "date": "updated 2025-11-11"},
+    {"id": "s3", "title": "Instagram Explore AI system card", "url": "https://transparency.meta.com/features/explaining-ranking/ig-explore/", "date": ""},
+    {"id": "s5", "title": "How to reset your Instagram content suggestions", "url": "https://about.instagram.com/blog/announcements/reset-instagram-content-suggestions", "date": "2024-11-19"}
+  ],
+  "rows": [
+    {"signal": "Likelihood you'll watch a reel all the way through / longer than most viewers of same-length reels", "kind": "doc", "sources": ["s1", "s2"], "demo": "Approximated: on-screen time after a play tap ÷ clip length (the embed hides real playback)."},
+    {"signal": "Likelihood you'll watch less than 3 seconds", "kind": "doc", "sources": ["s2"], "demo": "Fast skip: gone in under 1.5s with no tap. Counts −15."},
+    {"signal": "Likelihood you'll like a reel", "kind": "doc", "sources": ["s1"], "demo": "Like button, +25. Undo it on this page to see the effect."},
+    {"signal": "Likelihood you'll reshare / share off Instagram", "kind": "doc", "sources": ["s1", "s2"], "demo": "Share button, +30. Nothing is actually sent."},
+    {"signal": "Your activity: reels you liked, saved, reshared, commented on", "kind": "doc", "sources": ["s1"], "demo": "Likes, saves and shares in this session only. No comments."},
+    {"signal": "Time spent watching reels", "kind": "doc", "sources": ["s2"], "demo": "Dwell: visible, focused, loaded, not idle. Half weight without a play tap."},
+    {"signal": "Reels skipped within two seconds of opening", "kind": "doc", "sources": ["s2"], "demo": "Feeds the fast-skip flag and the swipe-speed histogram."},
+    {"signal": "Reel length", "kind": "doc", "sources": ["s2"], "demo": "Used to turn seconds into completion %. Lengths are approximate, from the source post."},
+    {"signal": "Information about the reel: audio, visuals, popularity", "kind": "doc", "sources": ["s1"], "demo": "Hand-labelled topic, niche, format and tone for each reel. Popularity shown only as the sourced/unverified viral tag."},
+    {"signal": "Information about the person who posted (followers, engagement)", "kind": "doc", "sources": ["s1"], "demo": "Creator handle shown. Not used in scoring."},
+    {"signal": "History of interacting with the person who posted", "kind": "doc", "sources": ["s1"], "demo": "Not observable: every creator here is new to you."},
+    {"signal": "Likelihood you'll go to the audio page / use the audio", "kind": "doc", "sources": ["s1", "s2"], "demo": "Not observable: audio controls live inside Instagram's player."},
+    {"signal": "Likelihood you'll comment, follow the author, or tap Interested", "kind": "doc", "sources": ["s2"], "demo": "Not offered in this demo."},
+    {"signal": "Not Interested", "kind": "doc", "sources": ["s1", "s3"], "demo": "Nope button, −40, then jumps to the next reel."},
+    {"signal": "Tap into the player (play intent)", "kind": "demo", "sources": [], "demo": "Seen when focus moves into the embed. Proves a tap, not playback. +10."},
+    {"signal": "Coming back to a reel", "kind": "demo", "sources": [], "demo": "Scrolling back to a reel already passed. +15."},
+    {"signal": "Opening caption / creator / source", "kind": "demo", "sources": [], "demo": "Small curiosity signals, +3 to +8."},
+    {"signal": "Swipe pace and attention trend", "kind": "demo", "sources": [], "demo": "Described in the reveal. Not used in topic scores."},
+    {"signal": "Accounts you follow, DMs, search, comments, device, location, long-term history", "kind": "na", "sources": [], "demo": "Not observable here, and not collected."}
+  ],
+  "controls_note": "Meta also documents user controls: Not Interested, Interested, Following feed, Sensitive Content Control, and resetting suggested content (s1, s2, s5)."
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Feed Knows</title>
+  <meta name="claude:search" content="A Reels-style experiment: scroll 40 real viral Instagram reels across sports, comedy, food, animals, tech, travel, fitness, music and satisfying clips, then see the interest profile an app could build from that one session. Dark, phone-first feed followed by a results page with ranked interests, confidence levels, charts, counterfactual undo controls and the evidence behind each guess. Similar to a recommendation-algorithm explainer or an attention-tracking demo.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 1. Disclosure, shown before the first swipe -->
+  <section id="intro" class="screen active" aria-labelledby="intro-title">
+    <div class="intro-inner">
+      <p class="eyebrow">A 40-swipe experiment</p>
+      <h1 id="intro-title">The Feed <em>Knows</em></h1>
+      <p class="lede">Scroll 40 real reels the way you normally would. Then see the interest profile an app could build from that one session, the evidence behind each guess, and where it is probably wrong.</p>
+
+      <details class="disclose" open>
+        <summary>What this page records (before you swipe)</summary>
+        <ul class="track-list">
+          <li><b>Which reels reach your screen</b> and for how long. Time counts only while the tab is visible, the page or player has focus, the embed has loaded, and you've touched something in the last 15 seconds.</li>
+          <li data-linkout="<b>Opening a reel on Instagram</b>, and how long you're away before coming back. That time away is used as an <i>estimate</i> of watching: this page can't see what you do on Instagram."><b>Taps into the video player.</b> We see that you tapped. Instagram doesn't tell embeds whether the video actually played.</li>
+          <li><b>Fast skips</b> (gone in under 1.5s), <b>coming back</b> to a reel, and how quickly you swipe.</li>
+          <li><b>Optional buttons</b>: like, save, share, not interested, caption, creator.</li>
+          <li><b>Not recorded:</b> your identity, location, device details, anything outside this tab. Background-tab time, idle time and broken embeds never count as engagement.</li>
+        </ul>
+        <p class="fine" data-linkout="Everything stays in this browser's local storage, with no analytics and no login. Nothing is sent anywhere. Videos open on Instagram itself, in a new tab, only when you choose. You can reset at any time.">Everything stays in this browser's local storage, with no analytics and no login. Instagram serves the embedded videos, so Instagram sees each embed load, as with any embed. You can reset at any time.</p>
+      </details>
+
+      <div class="intro-actions">
+        <button id="btn-start" class="btn primary">Start — track this session</button>
+        <button id="btn-resume" class="btn" hidden>Resume where I left off</button>
+        <button id="btn-sample" class="btn ghost">No-tracking demo (sample data)</button>
+        <button id="btn-reset-intro" class="btn ghost small">Reset stored data</button>
+      </div>
+      <p class="fine center">Works with touch, mouse wheel, or keys: <kbd>↑</kbd><kbd>↓</kbd> move · <kbd>L</kbd> like · <kbd>S</kbd> save · <kbd>N</kbd> not interested · <kbd>H</kbd> live overlay</p>
+    </div>
+  </section>
+
+  <!-- 2. Feed -->
+  <section id="feed-screen" class="screen" aria-label="Reel feed">
+    <header class="feed-top">
+      <span class="brand">The Feed <em>Knows</em></span>
+      <span id="mode-badge" class="badge">Tracking on</span>
+      <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="40" aria-valuenow="0">
+        <div class="bar"><i id="progress-fill"></i></div>
+        <span id="progress-text">0 of 40</span>
+      </div>
+      <button id="btn-hud" class="icon-btn" aria-pressed="false" title="Live overlay showing what it thinks so far (H)">◉ Live</button>
+      <button id="btn-finish" class="icon-btn" title="Jump to results">Results</button>
+    </header>
+    <div id="feed" class="feed" tabindex="-1"></div>
+    <aside id="hud" class="hud" hidden aria-live="polite">
+      <h3>What it thinks right now</h3>
+      <div id="hud-bars"></div>
+      <p id="hud-status" class="fine"></p>
+    </aside>
+    <div id="toast" class="toast" role="status"></div>
+  </section>
+
+  <!-- 3. Guess -->
+  <section id="guess-screen" class="screen" aria-labelledby="guess-title">
+    <div class="guess-inner">
+      <p class="eyebrow">Before the reveal</p>
+      <h2 id="guess-title">What do you think your top 3 are?</h2>
+      <p class="lede">Pick three topics. We'll score you against the model.</p>
+      <div id="guess-chips" class="chips"></div>
+      <button id="btn-reveal" class="btn primary" disabled>Show me what it learned</button>
+      <button id="btn-skip-guess" class="btn ghost small">Skip guessing</button>
+    </div>
+  </section>
+
+  <!-- 4. Reveal -->
+  <section id="reveal" class="screen" aria-labelledby="reveal-title">
+    <div id="reveal-root" class="reveal-inner"></div>
+  </section>
+
+  <script type="module" src="js/feed.js"></script>
+</body>
+</html>
