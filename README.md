@@ -47,7 +47,7 @@ The flow test stubs Instagram: each fake embed posts the same `MEASURE` message 
 
 ## Viral evidence
 
-`viral.status = "verified"` means the like count read from the official embed on 2026-12-08 was at least 250K, **or** a news article reported at least 1M views and the article's subject matched the embed's creator. Everything else is labelled "unverified" on the card. Counts change over time.
+`viral.status = "verified"` means the like count read from the official embed (on 2026-12-08, or 2026-12-14 for the 20 reels swapped in for US-viral picks) was at least 250K, **or** a news article reported at least 1M views and the article's subject matched the embed's creator. Everything else is labelled "unverified" on the card. Counts change over time.
 
 ## Privacy
 
